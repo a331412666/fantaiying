@@ -1,6 +1,6 @@
 {
   "spider": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/spider/f416b8c754c5fd75b8848d0081b4d821.jpg;md5;9d27dfc2e257edd2f1a0f34a115be155",
-  "wallpaper": "https://动态壁纸.饭.eu.org/",
+  "wallpaper": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/assets/img/wallpaper.jpg",
   "sites": [
     {
       "key": "点我切源",
@@ -347,7 +347,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://nos.netease.com/ysf/5af5fbe12a88b7c45aa1c21e6551826c.txt"
+        "json": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/assets/ext/29-mtv.txt"
       }
     },
     {
@@ -501,7 +501,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://nos.netease.com/ysf/0075389dca9afadd4614e9713765ff17.txt"
+        "json": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/assets/ext/40-bili.txt"
       }
     },
     {
@@ -517,7 +517,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://nos.netease.com/ysf/6496356286589c68f52c2f99c0c674c7.txt"
+        "json": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/assets/ext/41-biliych.txt"
       }
     },
     {
@@ -547,7 +547,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt"
+        "json": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/assets/ext/43-shaoer.txt"
       }
     },
     {
@@ -563,7 +563,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://nos.netease.com/ysf/d7a21cf34ede56f5c686ecfba5fc7e3f.txt"
+        "json": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/assets/ext/44-xiaoxue.txt"
       }
     },
     {
@@ -579,7 +579,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://nos.netease.com/ysf/8f55d520f8d70056695740ef151744a7.txt"
+        "json": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/assets/ext/45-chuzhong.txt"
       }
     },
     {
@@ -595,7 +595,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://nos.netease.com/ysf/c66a4b5356141c49fd45ec51568017b4.txt"
+        "json": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/assets/ext/46-gaozhong.txt"
       }
     },
     {
@@ -619,7 +619,7 @@
       "changeable": 0
     }
   ],
-  "logo": "https://img.36krcdn.com/hsossms/20261224/v2_610d1f7b3ec74048b552124a8bb41667@000000_img_000",
+  "logo": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/assets/img/logo.gif",
   "hosts": [
     "fiizvfck.top=cmcc.vvvv.ee",
     "sub.ottiptv.cc=cmcc.vvvv.ee"
@@ -628,19 +628,19 @@
     {
       "name": "Supprise",
       "type": 0,
-      "url": "https://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
+      "url": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/assets/lives/supprise.txt",
       "playerType": 2
     },
     {
       "name": "Kimentanm",
       "type": 0,
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/assets/lives/kimentanm.m3u",
       "playerType": 2
     },
     {
       "name": "虎牙一起看",
       "type": 0,
-      "url": "https://sub.ottiptv.cc/huyayqk.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/assets/lives/huyayqk.m3u",
       "playerType": 2,
       "timeout": 10,
       "ua": "okHttp/Mod-1.5.0.0"
@@ -648,7 +648,7 @@
     {
       "name": "斗鱼一起看",
       "type": 0,
-      "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/assets/lives/douyuyqk.m3u",
       "playerType": 2,
       "timeout": 10,
       "ua": "okHttp/Mod-1.5.0.0"
@@ -656,7 +656,7 @@
     {
       "name": "YY轮播",
       "type": 0,
-      "url": "https://sub.ottiptv.cc/yylunbo.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/assets/lives/yylunbo.m3u",
       "playerType": 2,
       "timeout": 10,
       "ua": "okHttp/Mod-1.5.0.0"
