@@ -1,5 +1,5 @@
 {
-  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/f416b8c754c5fd75b8848d0081b4d821.jpg;md5;9d27dfc2e257edd2f1a0f34a115be155",
+  "spider": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/spider/f416b8c754c5fd75b8848d0081b4d821.jpg;md5;9d27dfc2e257edd2f1a0f34a115be155",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "sites": [
     {
@@ -380,8 +380,8 @@
       "key": "虎牙js",
       "name": "🐯虎牙┃直播",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/虎牙.js",
+      "api": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/drpy/drpy2.min.js",
+      "ext": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/drpy/huya.js",
       "style": {
         "type": "rect",
         "ratio": 1.755
@@ -396,8 +396,8 @@
       "key": "斗鱼js",
       "name": "🐟斗鱼┃直播",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/斗鱼直播.js",
+      "api": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/drpy/drpy2.min.js",
+      "ext": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/drpy/douyu.js",
       "style": {
         "type": "rect",
         "ratio": 1.755
@@ -524,8 +524,8 @@
       "key": "dr_兔小贝",
       "name": "📚儿童┃启蒙",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/%E5%85%94%E5%B0%8F%E8%B4%9D.js",
+      "api": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/drpy/drpy2.min.js",
+      "ext": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@main/drpy/tuxiaobei.js",
       "style": {
         "type": "rect",
         "ratio": 1.597
@@ -628,7 +628,7 @@
     {
       "name": "Supprise",
       "type": 0,
-      "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
+      "url": "https://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "playerType": 2
     },
     {
