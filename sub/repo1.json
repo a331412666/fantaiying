@@ -1,20 +1,10 @@
 {
-  "spider": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/spider/f416b8c754c5fd75b8848d0081b4d821.jpg;md5;9d27dfc2e257edd2f1a0f34a115be155",
-  "wallpaper": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/assets/img/wallpaper.jpg",
+  "spider": "https://tinyurl.com/28eauq2y;md5;f35e30fa70ec4decf4f36d7d1db2c5c3",
+  "wallpaper": "https://tinyurl.com/26b9wuzh",
   "sites": [
     {
-      "key": "点我切源",
-      "name": "片单┃ <Fix瓜子>",
-      "type": 3,
-      "api": "csp_DouDouGuard",
-      "indexs": 1,
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0
-    },
-    {
       "key": "MDrive",
-      "name": "🗂我的云盘┃配置",
+      "name": "J8/云盘┃配置",
       "type": 3,
       "api": "csp_MyDriveGuard",
       "changeable": 0,
@@ -72,7 +62,7 @@
     },
     {
       "key": "爱刷",
-      "name": "♻️爱刷┃短视",
+      "name": "J8/短视",
       "type": 3,
       "api": "csp_SsspGuard",
       "searchable": 0,
@@ -86,7 +76,7 @@
     },
     {
       "key": "AiDj",
-      "name": "❤️AI剧┃弹幕",
+      "name": "J8/AI剧",
       "type": 3,
       "api": "csp_AiDjGuard",
       "quickSearch": 0,
@@ -95,7 +85,7 @@
     },
     {
       "key": "seed",
-      "name": "💡聚剧┃四盘",
+      "name": "J8/四盘",
       "type": 3,
       "api": "csp_SeedhubGuard",
       "ext": "5++kwLhNYm9UrO9wh7Dl7eKamTee4s/5",
@@ -106,7 +96,7 @@
     },
     {
       "key": "粤迷",
-      "name": "🦊粤迷┃港剧",
+      "name": "J8/港剧",
       "type": 3,
       "api": "csp_MaiDuiDuiGuard",
       "timeout": 10,
@@ -116,7 +106,7 @@
     },
     {
       "key": "韩剧",
-      "name": "🐱韩迷┃外剧",
+      "name": "J8/韩迷",
       "type": 3,
       "api": "csp_HanquanGuard",
       "timeout": 10,
@@ -126,7 +116,7 @@
     },
     {
       "key": "光影",
-      "name": "🌞光影┃不卡",
+      "name": "J8影视不卡",
       "type": 3,
       "api": "csp_T4Guard",
       "searchable": 1,
@@ -299,58 +289,6 @@
       "changeable": 1
     },
     {
-      "key": "九五",
-      "name": "⚽九五┃看球",
-      "type": 3,
-      "api": "csp_K9580Guard",
-      "timeout": 10,
-      "searchable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list"
-      }
-    },
-    {
-      "key": "多多",
-      "name": "🏀多多┃回放",
-      "type": 3,
-      "api": "csp_DoubaoGuard",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list"
-      }
-    },
-    {
-      "key": "吃瓜",
-      "name": "🏐吃瓜┃看球",
-      "type": 3,
-      "api": "csp_LiveGzGuard",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list"
-      }
-    },
-    {
-      "key": "MTV",
-      "name": "🎶明星┃MV",
-      "type": 3,
-      "api": "csp_BiliGuard",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "json": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/assets/ext/29-mtv.txt"
-      }
-    },
-    {
       "key": "有声小说",
       "name": "🎧有声┃小说",
       "type": 3,
@@ -364,24 +302,11 @@
       "changeable": 0
     },
     {
-      "key": "Aid",
-      "name": "🚑急救┃教学",
-      "type": 3,
-      "api": "csp_FirstAidGuard",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 3.8
-      }
-    },
-    {
       "key": "虎牙js",
       "name": "🐯虎牙┃直播",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/drpy/drpy2.min.js",
-      "ext": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/drpy/huya.js",
+      "api": "https://tinyurl.com/249f7q4q",
+      "ext": "https://tinyurl.com/2apqo5q7",
       "style": {
         "type": "rect",
         "ratio": 1.755
@@ -396,8 +321,8 @@
       "key": "斗鱼js",
       "name": "🐟斗鱼┃直播",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/drpy/drpy2.min.js",
-      "ext": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/drpy/douyu.js",
+      "api": "https://tinyurl.com/249f7q4q",
+      "ext": "https://tinyurl.com/28l2fqc7",
       "style": {
         "type": "rect",
         "ratio": 1.755
@@ -487,139 +412,9 @@
       "ext": {
         "Cloud-drive": "tvfan/Cloud-drive.txt"
       }
-    },
-    {
-      "key": "Bili",
-      "name": "🅱哔哔合集┃弹幕",
-      "type": 3,
-      "api": "csp_BiliGuard",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "json": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/assets/ext/40-bili.txt"
-      }
-    },
-    {
-      "key": "Biliych",
-      "name": "🅱哔哔演唱会┃弹幕",
-      "type": 3,
-      "api": "csp_BiliGuard",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "json": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/assets/ext/41-biliych.txt"
-      }
-    },
-    {
-      "key": "dr_兔小贝",
-      "name": "📚儿童┃启蒙",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/drpy/drpy2.min.js",
-      "ext": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/drpy/tuxiaobei.js",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0
-    },
-    {
-      "key": "少儿教育",
-      "name": "📚少儿┃教育",
-      "type": 3,
-      "api": "csp_BiliGuard",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "json": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/assets/ext/43-shaoer.txt"
-      }
-    },
-    {
-      "key": "小学课堂",
-      "name": "📚小学┃课堂",
-      "type": 3,
-      "api": "csp_BiliGuard",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "json": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/assets/ext/44-xiaoxue.txt"
-      }
-    },
-    {
-      "key": "初中课堂",
-      "name": "📚初中┃课堂",
-      "type": 3,
-      "api": "csp_BiliGuard",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "json": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/assets/ext/45-chuzhong.txt"
-      }
-    },
-    {
-      "key": "高中教育",
-      "name": "📚高中┃课堂",
-      "type": 3,
-      "api": "csp_BiliGuard",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "json": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/assets/ext/46-gaozhong.txt"
-      }
-    },
-    {
-      "key": "push_agent",
-      "name": "🛴手机┃推送",
-      "type": 3,
-      "api": "csp_PushGuard",
-      "searchable": 0,
-      "quickSearch": 0,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt"
-      }
-    },
-    {
-      "key": "cc",
-      "name": "请勿信视频中任何广告",
-      "type": 3,
-      "api": "csp_XPathGuard",
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0
     }
   ],
-  "logo": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/assets/img/logo.gif",
+  "logo": "https://tinyurl.com/25mxbmla",
   "hosts": [
     "fiizvfck.top=cmcc.vvvv.ee",
     "sub.ottiptv.cc=cmcc.vvvv.ee"
@@ -628,19 +423,19 @@
     {
       "name": "Supprise",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/assets/lives/supprise.txt",
+      "url": "https://tinyurl.com/2dqqh3sa",
       "playerType": 2
     },
     {
       "name": "Kimentanm",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/assets/lives/kimentanm.m3u",
+      "url": "https://tinyurl.com/2dz7j3bk",
       "playerType": 2
     },
     {
       "name": "虎牙一起看",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/assets/lives/huyayqk.m3u",
+      "url": "https://tinyurl.com/24cwva8q",
       "playerType": 2,
       "timeout": 10,
       "ua": "okHttp/Mod-1.5.0.0"
@@ -648,7 +443,7 @@
     {
       "name": "斗鱼一起看",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/assets/lives/douyuyqk.m3u",
+      "url": "https://tinyurl.com/2agu6xo5",
       "playerType": 2,
       "timeout": 10,
       "ua": "okHttp/Mod-1.5.0.0"
@@ -656,10 +451,11 @@
     {
       "name": "YY轮播",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/a331412666/fantaiying@523a8c749d99e438713c89ecc88b0bbe81eb59cb/assets/lives/yylunbo.m3u",
+      "url": "https://tinyurl.com/2xzs6fk4",
       "playerType": 2,
       "timeout": 10,
       "ua": "okHttp/Mod-1.5.0.0"
     }
-  ]
+  ],
+  "notice": "📢 欢迎使用「J8接口」订阅，片源随时更新，有问题反馈后台。祝观影愉快～"
 }
